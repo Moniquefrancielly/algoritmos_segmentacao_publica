@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se você usar este trabalho, cite-o como abaixo."
+title: "Segmentação de consumidores no comércio eletrônico com K-Means e DBSCAN"
+authors:
+  - family-names: "Santos"
+    given-names: "Monique Francielly da Silva"
+  - family-names: "Duarte"
+    given-names: "Eduardo da Silva"
+repository-code: "https://github.com/Moniquefrancielly/algoritmos_segmentacao_publica"
+license: MIT
+date-released: "2026-11-13"
+keywords:
+  - clustering
+  - customer segmentation
+  - RFM
+  - K-Means
+  - DBSCAN
