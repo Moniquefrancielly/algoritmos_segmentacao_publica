@@ -14,8 +14,11 @@ Como diferentes algoritmos de aprendizado não supervisionado identificam e dife
  
 - **Online Retail II**, do UCI Machine Learning Repository
 - Link: https://archive.ics.uci.edu/dataset/502/online+retail+ii
+- Licença: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode)
 - Transações de uma empresa britânica de e-commerce, de 01/12/2009 a 09/12/2011
 - Aproximadamente 1,07 milhão de registros, cada um representando um produto em uma fatura
+- Alterações feitas por nós: remoção de registros sem cliente, cancelamentos e valores inválidos; agregação por cliente (Recência, Frequência e Valor Monetário); transformação `log1p` e padronização. Os arquivos em `data/processed/` são resultado dessas alterações.
+
 > O dataset **não está no repositório** (é pesado). Baixe-o e salve como `data/raw/online_retail_II.xlsx`.
  
 ---
